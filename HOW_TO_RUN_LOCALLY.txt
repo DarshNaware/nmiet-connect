@@ -1,0 +1,111 @@
+NMIET CONNECT - HOW TO RUN THIS WEBSITE LOCALLY
+================================================
+
+This is a frontend-only prototype built with React, Vite, TypeScript, and
+Tailwind CSS. No database, backend server, or API keys are required to run it.
+All data is synthetic demonstration data stored locally in memory.
+
+
+1. PREREQUISITES
+----------------
+Make sure you have Node.js installed on your laptop (LTS version recommended,
+Node.js 18 or newer).
+
+Check if it is installed by opening a terminal (Command Prompt / PowerShell on
+Windows, or Terminal on macOS / Linux) and running:
+
+    node -v
+    npm -v
+
+If those commands are not recognized, download and install Node.js from:
+https://nodejs.org/
+
+
+2. OPEN THE PROJECT FOLDER IN A TERMINAL
+----------------------------------------
+Extract the ZIP folder (if downloaded as a ZIP) and navigate into the root
+folder that contains package.json.
+
+Example (replace the path with your actual folder path):
+
+    cd path/to/nmiet-connect
+
+Tip on Windows: Open the folder in File Explorer, click the address bar,
+type "cmd" (without quotes), and press Enter.
+
+
+3. INSTALL DEPENDENCIES
+-----------------------
+Run this command once inside the project folder:
+
+    npm install
+
+Wait until installation completes. (You need an internet connection only for
+this step.)
+
+
+4. START THE LOCAL DEVELOPMENT SERVER
+-------------------------------------
+Run:
+
+    npm run dev
+
+You should see a local URL in the terminal, typically:
+
+    http://localhost:3000/
+
+Open that URL in your web browser (Chrome, Edge, Firefox, or Safari).
+
+
+5. EXPLORING THE FIVE PORTALS
+-----------------------------
+- Use the landing page cards or the "Role" Demo Role Switcher in the top bar
+  to jump directly between all five portals without logging in:
+  1. Student Portal
+  2. Teacher Dashboard
+  3. HOD Dashboard
+  4. Director Dashboard
+  5. DEDSEC Admin Console
+
+- You can also open a specific portal directly via URL:
+    http://localhost:3000/?portal=student
+    http://localhost:3000/?portal=teacher
+    http://localhost:3000/?portal=hod
+    http://localhost:3000/?portal=director
+    http://localhost:3000/?portal=dedsec
+
+- To reset any edits made during a demo, use "Reset demo data" in the profile
+  menu or go to DEDSEC Console -> Demo Environment -> Reset Demonstration Data.
+
+
+6. STOPPING THE SERVER
+----------------------
+In the terminal where the site is running, press:
+
+    Ctrl + C
+
+
+7. OPTIONAL: PRODUCTION BUILD & PREVIEW
+---------------------------------------
+To check TypeScript types:
+
+    npm run lint
+
+To build a production version into the dist/ folder and preview it locally:
+
+    npm run build
+    npm run preview
+
+
+8. TROUBLESHOOTING
+------------------
+- "Port 3000 is already in use":
+  Close any other terminal running a server on port 3000, or run:
+    npx vite --port=3001
+
+- "'npm' is not recognized":
+  Install Node.js from https://nodejs.org/, then close and reopen your terminal.
+
+- Changes reset after refreshing the browser:
+  This is expected in this frontend-only prototype. All data is hardcoded
+  synthetic demo data stored in browser memory.

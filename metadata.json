@@ -1,0 +1,6 @@
+{
+  "name": "NMIET CONNECT",
+  "description": "Academic Feedback, Attendance Verification, and Teaching Intelligence platform prototype for NMIET.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
