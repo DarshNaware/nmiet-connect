@@ -395,7 +395,7 @@ export function StudentPortal({
                 },
                 {
                   key: 'relevance',
-                  prompt: '5. Was the topic relevant to the subject?',
+                  prompt: '5. Was the pace of the lecture comfortable to follow?',
                   value: relevance,
                   onChange: (v: TriAnswer) => {
                     setRelevance(v);
